@@ -6,7 +6,6 @@ export default function Project({ title, stack, description, gitLink }) {
       <p className="text-gray-300 mb-6">{description}</p>
       <div className="flex gap-4">
         <a className="px-5 py-2 border rounded-lg " href={gitLink}>GitHub</a>
-        <a className="px-5 py-2 border rounded-lg " href="#">Live Demo</a>
       </div>
     </div>
   );
