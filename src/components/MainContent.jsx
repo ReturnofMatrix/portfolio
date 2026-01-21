@@ -6,7 +6,7 @@ import Contact from "./Contact";
 
 export default function MainContent() {
   return (
-    <main className="flex-1 overflow-y-auto">
+    <main className="flex-1">
       <section id="hero"><Hero /></section>
       <section id="skills"><Skills /></section>
       <section id="projects"><Projects /></section>

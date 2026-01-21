@@ -2,9 +2,9 @@ import Project from './Project';
 
 export default function Projects() {
   return (
-    <section className="px-12 py-20 border-t border-gray-800">
-      <h2 className="text-4xl font-bold mb-10">Projects</h2>
-      <div className="space-y-12">
+    <section className="border-t border-gray-800 px-6 py-16 sm:px-12 sm:py-20">
+      <h2 className="text-3xl font-bold mb-8 sm:text-4xl sm:mb-10">Projects</h2>
+      <div className="space-y-8 sm:space-y-12">
         <Project
           title="InstaChat SPA (Social Media Site)"
           stack="ReactJS • Express • NodeJS • PostgreSQL"
