@@ -3,7 +3,7 @@ import MainContent from './components/MainContent';
 
 function App() {
   return (
-    <div className="min-h-screen bg-black text-white md:flex">
+    <div className="min-h-screen overflow-x-hidden md:flex">
       <Sidebar />
       <MainContent />
     </div>

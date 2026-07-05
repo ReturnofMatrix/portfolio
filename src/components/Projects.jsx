@@ -2,26 +2,34 @@ import Project from './Project';
 
 export default function Projects() {
   return (
-    <section className="border-t border-gray-800 px-6 py-16 sm:px-12 sm:py-20">
-      <h2 className="text-3xl font-bold mb-8 sm:text-4xl sm:mb-10">Projects</h2>
-      <div className="space-y-8 sm:space-y-12">
+    <section className="border-t border-surface-border px-5 py-14 sm:px-12 sm:py-20">
+      <h2 className="text-3xl font-bold mb-2 sm:text-4xl sm:mb-3">
+        <span className="text-gradient">Projects</span>
+      </h2>
+      <p className="text-gray-400 mb-8 sm:mb-10 text-sm sm:text-base">Selected work</p>
+      <div className="space-y-6 sm:space-y-8">
         <Project
-          title="InstaChat SPA (Social Media Site)"
-          stack="ReactJS • Express • NodeJS • PostgreSQL"
-          description="A social platform enabling posting, commenting, saving content, and user interaction. Implemented PassportJS for secure authentication and built scalable backend APIs, improving system design and real-world application workflows."
+          title="AI Chatbot Dashboard"
+          period="Nov 2025 — Jan 2026"
+          stack="Java • Spring Boot • Hibernate/JPA • MongoDB • Docker • GitHub Actions"
+          highlights={[
+            "Designed a layered Spring Boot backend following clean architecture using DTOs and Hibernate ORM.",
+            "Developed RESTful APIs for AI conversation management and backend orchestration.",
+            "Containerized with Docker and automated CI/CD using GitHub Actions.",
+            "Applied object-oriented design principles to build scalable backend services.",
+          ]}
+        />
+        <Project
+          title="InstaChat — Full-Stack Social Media Platform"
+          period="May 2024 — Dec 2024"
+          stack="React.js • Node.js • Express.js • PostgreSQL • Passport.js • Docker"
+          highlights={[
+            "Built a full-stack social platform using React.js, Express.js and PostgreSQL.",
+            "Designed and implemented 15+ RESTful APIs supporting authentication, messaging and social features.",
+            "Implemented JWT authentication, Passport.js and role-based authorization.",
+            "Dockerized the application using Docker Compose for consistent deployments.",
+          ]}
           gitLink="https://github.com/ReturnofMatrix/messagingApp"
-        />
-        <Project
-          title="Where's Waldo – Photo Tagging Game"
-          stack="React • Express • MongoDB • Tailwind"
-          description="A real-time image finder game with timer, leaderboard, and coordinate-based hit detection. Includes Prisma/Postgres models for sessions, server validation for clicks, and persistent leaderboard with instant restart flow."
-          gitLink="https://github.com/ReturnofMatrix/whereIsWaldo"
-        />
-        <Project
-          title="Inventory Management System"
-          stack="NodeJS • Express • MySQL"
-          description="Business management system for products, suppliers, and orders. Simplified stock workflows and CRUD operations, strengthening backend architecture and enterprise workflow understanding."
-          gitLink="https://github.com/ReturnofMatrix/inventory"
         />
       </div>
     </section>
