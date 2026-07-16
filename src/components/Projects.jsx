@@ -1,12 +1,14 @@
 import Project from './Project';
+import SectionHeader from "./SectionHeader";
 
 export default function Projects() {
   return (
     <section className="border-t border-surface-border px-5 py-14 sm:px-12 sm:py-20">
-      <h2 className="text-3xl font-bold mb-2 sm:text-4xl sm:mb-3">
-        <span className="text-gradient">Projects</span>
-      </h2>
-      <p className="text-gray-400 mb-8 sm:mb-10 text-sm sm:text-base">Selected work</p>
+      <SectionHeader
+        eyebrow="Builds"
+        title="Projects"
+        subtitle="A few things I’ve shipped end-to-end."
+      />
       <div className="space-y-6 sm:space-y-8">
         <Project
           title="AI Chatbot Dashboard"
@@ -27,7 +29,7 @@ export default function Projects() {
             "Built a full-stack social platform using React.js, Express.js and PostgreSQL.",
             "Designed and implemented 15+ RESTful APIs supporting authentication, messaging and social features.",
             "Implemented JWT authentication, Passport.js and role-based authorization.",
-            "Dockerized the application using Docker Compose for consistent deployments.",
+            "Dockerized the application using Docker Compose for consistent local development and deployment.",
           ]}
           gitLink="https://github.com/ReturnofMatrix/messagingApp"
         />

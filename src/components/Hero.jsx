@@ -1,8 +1,15 @@
 import DeveloperIllustration from "./DeveloperIllustration";
 
+const quickChips = [
+  { label: "PERN", tone: "from-accent-cyan/20 to-accent-cyan/5", border: "border-accent-cyan/25", dot: "bg-accent-cyan" },
+  { label: "Next.js", tone: "from-accent-violet/20 to-accent-violet/5", border: "border-accent-violet/25", dot: "bg-accent-violet" },
+  { label: "AWS", tone: "from-accent-amber/20 to-accent-amber/5", border: "border-accent-amber/25", dot: "bg-accent-amber" },
+  { label: "Bedrock", tone: "from-accent-fuchsia/20 to-accent-fuchsia/5", border: "border-accent-fuchsia/25", dot: "bg-accent-fuchsia" },
+];
+
 export default function Hero() {
   return (
-    <section className="relative flex min-h-[100svh] flex-col justify-center px-5 py-12 sm:px-12 sm:py-16 lg:flex-row lg:items-center lg:gap-12 lg:px-16">
+    <section className="relative bg-hero-wash flex min-h-[100svh] flex-col justify-center px-5 py-12 sm:px-12 sm:py-16 lg:flex-row lg:items-center lg:gap-12 lg:px-16">
       <div className="flex-1 order-2 lg:order-1">
         <p className="mb-3 text-sm font-medium uppercase tracking-widest text-accent-cyan sm:text-base">
           Hello, I'm
@@ -14,19 +21,32 @@ export default function Hero() {
           Full-Stack Developer
         </h2>
         <p className="max-w-xl text-gray-400 mb-8 text-base leading-relaxed sm:text-lg">
-          Building scalable web apps with Java, Spring Boot, React, Next.js and AWS —
-          including AI-powered features with Amazon Bedrock and production-grade cloud systems.
+          Full-stack developer building scalable web apps with the PERN stack, Next.js and AWS —
+          including AI-powered features with Amazon Bedrock and production-grade backend systems.
         </p>
+
+        <div className="mb-7 flex flex-wrap gap-2.5 sm:mb-8">
+          {quickChips.map((chip) => (
+            <span
+              key={chip.label}
+              className={`inline-flex items-center gap-2 rounded-full border ${chip.border} bg-gradient-to-b ${chip.tone} px-3 py-1.5 text-xs font-semibold text-gray-200 ring-gradient`}
+            >
+              <span className={`h-1.5 w-1.5 rounded-full ${chip.dot}`} />
+              {chip.label}
+            </span>
+          ))}
+        </div>
+
         <div className="flex flex-wrap gap-3 sm:gap-4">
           <a
             href="#experience"
-            className="px-6 py-3 rounded-lg font-semibold bg-gradient-to-r from-accent-cyan to-accent-violet text-black transition-opacity hover:opacity-90"
+            className="px-6 py-3 rounded-xl font-semibold bg-gradient-to-r from-accent-cyan via-accent-violet to-accent-fuchsia text-black transition-opacity hover:opacity-90 shadow-glowViolet"
           >
             View Experience
           </a>
           <a
             href="#contact"
-            className="px-6 py-3 border border-accent-cyan/50 rounded-lg font-semibold text-accent-cyan transition-colors hover:border-accent-cyan hover:bg-accent-cyan/10"
+            className="px-6 py-3 border border-accent-cyan/40 rounded-xl font-semibold text-accent-cyan transition-colors hover:border-accent-cyan hover:bg-accent-cyan/10 ring-gradient"
           >
             Contact Me
           </a>

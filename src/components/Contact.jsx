@@ -1,3 +1,5 @@
+import SectionHeader from "./SectionHeader";
+
 const contactLinks = [
   { icon: "📞", label: "+91 89997 29065", href: "tel:+918999729065" },
   {
@@ -7,28 +9,24 @@ const contactLinks = [
   },
   {
     icon: "🔗",
-    label: "linkedin.com/in/roshan-bhogan",
-    href: "https://linkedin.com/in/roshan-bhogan",
+    label: "linkedin.com/in/roshanbhogan777",
+    href: "https://www.linkedin.com/in/roshanbhogan777/",
   },
   {
     icon: "💻",
     label: "github.com/ReturnofMatrix",
     href: "https://github.com/ReturnofMatrix",
   },
-  {
-    icon: "🌐",
-    label: "returnofmatrix.github.io/portfolio",
-    href: "https://returnofmatrix.github.io/portfolio/",
-  },
 ];
 
 export default function Contact() {
   return (
     <section className="border-t border-surface-border px-5 py-14 pb-20 sm:px-12 sm:py-20 sm:pb-24">
-      <h2 className="text-3xl font-bold mb-2 sm:text-4xl sm:mb-3">
-        <span className="text-gradient">Contact</span>
-      </h2>
-      <p className="text-gray-400 mb-8 sm:mb-10 text-sm sm:text-base">Let's connect</p>
+      <SectionHeader
+        eyebrow="Reach out"
+        title="Contact"
+        subtitle="Best ways to reach me — I’m quick to respond."
+      />
       <div className="space-y-4">
         {contactLinks.map((link) => (
           <a
@@ -36,10 +34,13 @@ export default function Contact() {
             href={link.href}
             target={link.href.startsWith("tel") || link.href.startsWith("mailto") ? undefined : "_blank"}
             rel={link.href.startsWith("tel") || link.href.startsWith("mailto") ? undefined : "noreferrer"}
-            className="flex items-center gap-3 rounded-xl border border-surface-border bg-surface-card px-4 py-4 text-gray-300 transition-colors hover:border-accent-cyan/40 hover:text-accent-cyan sm:px-5"
+            className="group flex items-center gap-3 rounded-2xl border border-surface-border bg-surface-card/80 px-4 py-4 text-gray-300 backdrop-blur ring-gradient transition-colors hover:border-accent-cyan/45 hover:text-white sm:px-5"
           >
             <span className="text-xl shrink-0">{link.icon}</span>
             <span className="break-all text-sm sm:text-base">{link.label}</span>
+            <span className="ml-auto hidden rounded-full border border-surface-border bg-surface/70 px-3 py-1 text-xs text-gray-300 ring-gradient transition-colors group-hover:border-accent-violet/45 group-hover:text-accent-violet sm:inline-flex">
+              Open →
+            </span>
           </a>
         ))}
       </div>

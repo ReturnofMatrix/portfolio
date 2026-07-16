@@ -1,4 +1,5 @@
 import SkillCard from './SkillCard';
+import SectionHeader from "./SectionHeader";
 
 const skillGroups = [
   {
@@ -15,7 +16,7 @@ const skillGroups = [
   },
   {
     title: "Backend",
-    items: ["Node.js", "Express.js", "Spring Boot", "Hibernate/JPA", "RESTful APIs", "JWT Auth"],
+    items: ["Node.js", "Express.js", "Spring Boot", "Hibernate/JPA", "RESTful APIs", "JWT Authentication"],
   },
   {
     title: "Databases",
@@ -23,11 +24,11 @@ const skillGroups = [
   },
   {
     title: "Cloud & DevOps",
-    items: ["AWS (EC2, Lambda, S3, RDS)", "Amplify", "ACM", "Bedrock", "Docker", "Git", "GitHub Actions"],
+    items: ["AWS (EC2, Lambda, S3, RDS, Amplify, ACM, Bedrock)", "Docker", "Git", "GitHub Actions (CI/CD)"],
   },
   {
     title: "AI / ML",
-    items: ["LLM Integrations", "Amazon Bedrock", "Amazon Nova", "Claude Haiku", "Prompt Engineering", "Tool Calling"],
+    items: ["LLM Integrations", "Amazon Bedrock", "Amazon Nova", "Prompt Engineering", "Tool Calling", "AI Agents"],
   },
   {
     title: "Testing",
@@ -38,10 +39,11 @@ const skillGroups = [
 export default function Skills() {
   return (
     <section className="border-t border-surface-border px-5 py-14 sm:px-12 sm:py-20">
-      <h2 className="text-3xl font-bold mb-2 sm:text-4xl sm:mb-3">
-        <span className="text-gradient">Technical Skills</span>
-      </h2>
-      <p className="text-gray-400 mb-8 sm:mb-10 text-sm sm:text-base">Technologies and tools I work with</p>
+      <SectionHeader
+        eyebrow="Toolkit"
+        title="Technical Skills"
+        subtitle="Languages, frameworks and systems I’m comfortable shipping with."
+      />
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
         {skillGroups.map((group) => (
           <SkillCard key={group.title} title={group.title} items={group.items} />

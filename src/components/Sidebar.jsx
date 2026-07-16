@@ -66,7 +66,7 @@ export default function Sidebar() {
       </header>
 
       {/* Desktop sidebar */}
-      <aside className="sticky top-0 hidden h-screen w-72 shrink-0 border-r border-surface-border bg-surface/50 p-8 md:block">
+      <aside className="sticky top-0 hidden h-screen w-72 shrink-0 border-r border-surface-border bg-surface/55 p-8 backdrop-blur md:block">
         <h1 className="text-3xl font-bold mb-2 text-gradient">Roshan Bhogan</h1>
         <p className="text-gray-400 mb-8">Full-Stack Developer</p>
 
@@ -75,7 +75,7 @@ export default function Sidebar() {
             <a
               key={link.href}
               href={link.href}
-              className="group flex items-center gap-2 rounded-lg px-3 py-2 transition-colors hover:bg-accent-cyan/10"
+              className="group flex items-center gap-2 rounded-xl px-3 py-2.5 transition-colors hover:bg-gradient-to-r hover:from-accent-cyan/10 hover:via-accent-violet/10 hover:to-accent-fuchsia/10"
             >
               <span className="text-accent-cyan transition-transform group-hover:translate-x-1">➤</span>
               <span className="group-hover:text-accent-cyan">{link.label}</span>
@@ -84,7 +84,7 @@ export default function Sidebar() {
         </nav>
 
         <div className="absolute bottom-8 left-8 right-8">
-          <div className="rounded-lg border border-surface-border bg-surface-card p-4">
+          <div className="rounded-2xl border border-surface-border bg-surface-card/85 p-4 backdrop-blur ring-gradient">
             <p className="text-xs font-mono text-accent-cyan mb-1">{"> status"}</p>
             <p className="text-sm text-gray-400">Intern @ BharatGo</p>
           </div>
